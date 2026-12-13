@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+reports/
+.DS_Store
+.env
+.env.*
+venv/
+*.pcap
+*.pcapng
+!captures/sample_200.pcap
+*.log
+.coverage
+htmlcov/
