@@ -1,5 +1,7 @@
 # CAPTRIVEX documentation
 
+For minute-detail viva preparation, use the [full 94-page viva manual and exact-source companion](viva/README.md), with 400 answered questions, library/API explanations and code-level traces. The shorter guides below remain useful for quick revision.
+
 Reviewed on 13 December 2026. These notes describe the code in this repository, including the review fixes. Start with the summary, follow one packet through the walkthrough, and then practise the questions aloud.
 
 | Document | What you will learn |

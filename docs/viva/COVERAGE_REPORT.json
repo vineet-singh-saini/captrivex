@@ -1,0 +1,1642 @@
+{
+  "prepared_date": "2026-12-13",
+  "answered_questions": 400,
+  "projects": {
+    "CAPTRIVEX": {
+      "source_revision": "eb335506d5e120a6355d2083093ede8445552474",
+      "files": [
+        {
+          "path": "analyzer.py",
+          "sha256": "2323f0ee74de25266a5752a0fd9c07a6730bb4b9ea045e27573f2dcec1f23ab0",
+          "lines": 89
+        },
+        {
+          "path": "create_sample.py",
+          "sha256": "abafb1bf08826286213120c6fb94eaee74412894f8c72f76605a08b59143ebdf",
+          "lines": 155
+        },
+        {
+          "path": "detections.py",
+          "sha256": "37b93ab8c8982e441231aa8c03611d1a0596d629c504a808de965342a3057f00",
+          "lines": 290
+        },
+        {
+          "path": "main.py",
+          "sha256": "e519da8a53cbee67755738e38c97e87f76b01fad811a8fa19a12e97b21361fe4",
+          "lines": 433
+        },
+        {
+          "path": "parser.py",
+          "sha256": "97ae01f3e34f83524b77c54450505bb18bf103c8f1334f97dc1cf4f9b53837ad",
+          "lines": 116
+        },
+        {
+          "path": "tests/test_regressions.py",
+          "sha256": "5bc60f5db9e123579b93c4eb2d11a961dae7c7c6168dd5016c5d6e87d56abae9",
+          "lines": 107
+        }
+      ],
+      "functions": [
+        {
+          "file": "analyzer.py",
+          "name": "analyze_traffic",
+          "signature": "analyze_traffic(packets)",
+          "line": 5,
+          "end_line": 89
+        },
+        {
+          "file": "create_sample.py",
+          "name": "add",
+          "signature": "add(packet, seconds)",
+          "line": 24,
+          "end_line": 26
+        },
+        {
+          "file": "create_sample.py",
+          "name": "make_tcp",
+          "signature": "make_tcp(src, dst, sport, dport, flags)",
+          "line": 29,
+          "end_line": 32
+        },
+        {
+          "file": "create_sample.py",
+          "name": "make_udp",
+          "signature": "make_udp(src, dst, sport, dport, payload=None)",
+          "line": 35,
+          "end_line": 41
+        },
+        {
+          "file": "detections.py",
+          "name": "detect_port_scans",
+          "signature": "detect_port_scans(packets, min_ports=5, window_seconds=10)",
+          "line": 5,
+          "end_line": 64
+        },
+        {
+          "file": "detections.py",
+          "name": "detect_nxdomain_bursts",
+          "signature": "detect_nxdomain_bursts(packets, min_responses=4, window_seconds=10)",
+          "line": 68,
+          "end_line": 111
+        },
+        {
+          "file": "detections.py",
+          "name": "detect_rst_bursts",
+          "signature": "detect_rst_bursts(packets, min_resets=5, window_seconds=10)",
+          "line": 114,
+          "end_line": 168
+        },
+        {
+          "file": "detections.py",
+          "name": "detect_repeated_syn",
+          "signature": "detect_repeated_syn(packets, min_syn=5, window_seconds=10)",
+          "line": 171,
+          "end_line": 226
+        },
+        {
+          "file": "detections.py",
+          "name": "detect_host_sweeps",
+          "signature": "detect_host_sweeps(packets, min_hosts=5, window_seconds=10)",
+          "line": 229,
+          "end_line": 290
+        },
+        {
+          "file": "main.py",
+          "name": "print_banner",
+          "signature": "print_banner()",
+          "line": 19,
+          "end_line": 49
+        },
+        {
+          "file": "main.py",
+          "name": "filter_packets",
+          "signature": "filter_packets(packets, protocol=None)",
+          "line": 53,
+          "end_line": 60
+        },
+        {
+          "file": "main.py",
+          "name": "capture_hash",
+          "signature": "capture_hash(file_path)",
+          "line": 66,
+          "end_line": 75
+        },
+        {
+          "file": "main.py",
+          "name": "print_counts",
+          "signature": "print_counts(title, counts)",
+          "line": 78,
+          "end_line": 84
+        },
+        {
+          "file": "main.py",
+          "name": "inspect_packet",
+          "signature": "inspect_packet(packet)",
+          "line": 89,
+          "end_line": 159
+        },
+        {
+          "file": "main.py",
+          "name": "print_traffic_summary",
+          "signature": "print_traffic_summary(summary)",
+          "line": 164,
+          "end_line": 240
+        },
+        {
+          "file": "main.py",
+          "name": "print_traffic_summary.heading",
+          "signature": "heading(number, title)",
+          "line": 167,
+          "end_line": 169
+        },
+        {
+          "file": "main.py",
+          "name": "print_traffic_summary.print_table",
+          "signature": "print_table(number, title, data, column='ADDRESS')",
+          "line": 171,
+          "end_line": 180
+        },
+        {
+          "file": "main.py",
+          "name": "print_security_findings",
+          "signature": "print_security_findings(findings)",
+          "line": 246,
+          "end_line": 327
+        },
+        {
+          "file": "main.py",
+          "name": "print_results",
+          "signature": "print_results(summary, findings)",
+          "line": 333,
+          "end_line": 335
+        },
+        {
+          "file": "main.py",
+          "name": "main",
+          "signature": "main()",
+          "line": 340,
+          "end_line": 429
+        },
+        {
+          "file": "parser.py",
+          "name": "read_packets",
+          "signature": "read_packets(file_path)",
+          "line": 12,
+          "end_line": 116
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "record",
+          "signature": "record(number, timestamp, flags='S', destination='198.51.100.1', port=443)",
+          "line": 21,
+          "end_line": 27
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_filter_checks_all_packets_and_returns_empty_list",
+          "signature": "test_filter_checks_all_packets_and_returns_empty_list()",
+          "line": 30,
+          "end_line": 34
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_exact_count_threshold_and_window",
+          "signature": "test_exact_count_threshold_and_window(detector, flags)",
+          "line": 38,
+          "end_line": 43
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_rst_evidence_uses_each_groups_destination",
+          "signature": "test_rst_evidence_uses_each_groups_destination()",
+          "line": 46,
+          "end_line": 50
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_port_scan_counts_distinct_ports_and_ignores_syn_ack",
+          "signature": "test_port_scan_counts_distinct_ports_and_ignores_syn_ack()",
+          "line": 53,
+          "end_line": 60
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_host_sweep_requires_distinct_hosts",
+          "signature": "test_host_sweep_requires_distinct_hosts()",
+          "line": 63,
+          "end_line": 68
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_empty_and_invalid_capture",
+          "signature": "test_empty_and_invalid_capture(tmp_path)",
+          "line": 71,
+          "end_line": 79
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_synthetic_capture_exercises_all_five_detectors",
+          "signature": "test_synthetic_capture_exercises_all_five_detectors()",
+          "line": 82,
+          "end_line": 91
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_cli_json_and_input_overwrite_guard",
+          "signature": "test_cli_json_and_input_overwrite_guard(tmp_path)",
+          "line": 94,
+          "end_line": 107
+        }
+      ],
+      "import_bindings": [
+        {
+          "file": "analyzer.py",
+          "line": 2,
+          "origin": "collections.Counter",
+          "binding": "Counter"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 7,
+          "origin": "pathlib.Path",
+          "binding": "Path"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 9,
+          "origin": "scapy.layers.dns.DNS",
+          "binding": "DNS"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 9,
+          "origin": "scapy.layers.dns.DNSQR",
+          "binding": "DNSQR"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 9,
+          "origin": "scapy.layers.dns.DNSRR",
+          "binding": "DNSRR"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 10,
+          "origin": "scapy.layers.inet.ICMP",
+          "binding": "ICMP"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 10,
+          "origin": "scapy.layers.inet.IP",
+          "binding": "IP"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 10,
+          "origin": "scapy.layers.inet.TCP",
+          "binding": "TCP"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 10,
+          "origin": "scapy.layers.inet.UDP",
+          "binding": "UDP"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 11,
+          "origin": "scapy.layers.inet6.IPv6",
+          "binding": "IPv6"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 12,
+          "origin": "scapy.layers.l2.ARP",
+          "binding": "ARP"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 12,
+          "origin": "scapy.layers.l2.Ether",
+          "binding": "Ether"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 13,
+          "origin": "scapy.packet.Raw",
+          "binding": "Raw"
+        },
+        {
+          "file": "create_sample.py",
+          "line": 14,
+          "origin": "scapy.utils.wrpcap",
+          "binding": "wrpcap"
+        },
+        {
+          "file": "detections.py",
+          "line": 2,
+          "origin": "collections.Counter",
+          "binding": "Counter"
+        },
+        {
+          "file": "detections.py",
+          "line": 2,
+          "origin": "collections.defaultdict",
+          "binding": "defaultdict"
+        },
+        {
+          "file": "detections.py",
+          "line": 2,
+          "origin": "collections.deque",
+          "binding": "deque"
+        },
+        {
+          "file": "main.py",
+          "line": 2,
+          "origin": "argparse",
+          "binding": "argparse"
+        },
+        {
+          "file": "main.py",
+          "line": 3,
+          "origin": "hashlib",
+          "binding": "hashlib"
+        },
+        {
+          "file": "main.py",
+          "line": 4,
+          "origin": "json",
+          "binding": "json"
+        },
+        {
+          "file": "main.py",
+          "line": 5,
+          "origin": "sys",
+          "binding": "sys"
+        },
+        {
+          "file": "main.py",
+          "line": 6,
+          "origin": "pathlib.Path",
+          "binding": "Path"
+        },
+        {
+          "file": "main.py",
+          "line": 7,
+          "origin": "textwrap",
+          "binding": "textwrap"
+        },
+        {
+          "file": "main.py",
+          "line": 8,
+          "origin": "analyzer.analyze_traffic",
+          "binding": "analyze_traffic"
+        },
+        {
+          "file": "main.py",
+          "line": 9,
+          "origin": "detections.detect_port_scans",
+          "binding": "detect_port_scans"
+        },
+        {
+          "file": "main.py",
+          "line": 9,
+          "origin": "detections.detect_nxdomain_bursts",
+          "binding": "detect_nxdomain_bursts"
+        },
+        {
+          "file": "main.py",
+          "line": 9,
+          "origin": "detections.detect_rst_bursts",
+          "binding": "detect_rst_bursts"
+        },
+        {
+          "file": "main.py",
+          "line": 9,
+          "origin": "detections.detect_repeated_syn",
+          "binding": "detect_repeated_syn"
+        },
+        {
+          "file": "main.py",
+          "line": 9,
+          "origin": "detections.detect_host_sweeps",
+          "binding": "detect_host_sweeps"
+        },
+        {
+          "file": "main.py",
+          "line": 10,
+          "origin": "parser.read_packets",
+          "binding": "read_packets"
+        },
+        {
+          "file": "main.py",
+          "line": 427,
+          "origin": "traceback",
+          "binding": "traceback"
+        },
+        {
+          "file": "parser.py",
+          "line": 2,
+          "origin": "datetime.datetime",
+          "binding": "datetime"
+        },
+        {
+          "file": "parser.py",
+          "line": 2,
+          "origin": "datetime.timezone",
+          "binding": "timezone"
+        },
+        {
+          "file": "parser.py",
+          "line": 3,
+          "origin": "pathlib.Path",
+          "binding": "Path"
+        },
+        {
+          "file": "parser.py",
+          "line": 4,
+          "origin": "scapy.layers.l2.ARP",
+          "binding": "ARP"
+        },
+        {
+          "file": "parser.py",
+          "line": 5,
+          "origin": "scapy.error.Scapy_Exception",
+          "binding": "Scapy_Exception"
+        },
+        {
+          "file": "parser.py",
+          "line": 6,
+          "origin": "scapy.layers.dns.DNS",
+          "binding": "DNS"
+        },
+        {
+          "file": "parser.py",
+          "line": 7,
+          "origin": "scapy.layers.inet.IP",
+          "binding": "IP"
+        },
+        {
+          "file": "parser.py",
+          "line": 7,
+          "origin": "scapy.layers.inet.TCP",
+          "binding": "TCP"
+        },
+        {
+          "file": "parser.py",
+          "line": 7,
+          "origin": "scapy.layers.inet.UDP",
+          "binding": "UDP"
+        },
+        {
+          "file": "parser.py",
+          "line": 7,
+          "origin": "scapy.layers.inet.ICMP",
+          "binding": "ICMP"
+        },
+        {
+          "file": "parser.py",
+          "line": 8,
+          "origin": "scapy.layers.inet6.IPv6",
+          "binding": "IPv6"
+        },
+        {
+          "file": "parser.py",
+          "line": 9,
+          "origin": "scapy.utils.PcapReader",
+          "binding": "PcapReader"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 3,
+          "origin": "json",
+          "binding": "json"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 4,
+          "origin": "subprocess",
+          "binding": "subprocess"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 5,
+          "origin": "sys",
+          "binding": "sys"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 6,
+          "origin": "pathlib.Path",
+          "binding": "Path"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 8,
+          "origin": "pytest",
+          "binding": "pytest"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 10,
+          "origin": "analyzer.analyze_traffic",
+          "binding": "analyze_traffic"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 11,
+          "origin": "detections.detect_host_sweeps",
+          "binding": "detect_host_sweeps"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 11,
+          "origin": "detections.detect_nxdomain_bursts",
+          "binding": "detect_nxdomain_bursts"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 11,
+          "origin": "detections.detect_port_scans",
+          "binding": "detect_port_scans"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 11,
+          "origin": "detections.detect_repeated_syn",
+          "binding": "detect_repeated_syn"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 11,
+          "origin": "detections.detect_rst_bursts",
+          "binding": "detect_rst_bursts"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 15,
+          "origin": "main.filter_packets",
+          "binding": "filter_packets"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 16,
+          "origin": "parser.read_packets",
+          "binding": "read_packets"
+        }
+      ]
+    },
+    "WebSentry V1": {
+      "source_revision": "11c887cbb39e4dd6c791a059efaa6252c21ddd30",
+      "files": [
+        {
+          "path": "checks/__init__.py",
+          "sha256": "385848c5b525d82e1adba45eeb21c5f288e571757ddddd1b15e1bc5807a5add7",
+          "lines": 1
+        },
+        {
+          "path": "checks/authentication.py",
+          "sha256": "a7eca76a6ebdc1745a0a10b29d3f864023a139645483e54a11b85cb23dce2125",
+          "lines": 42
+        },
+        {
+          "path": "checks/authorization.py",
+          "sha256": "108f0a0cc5e779c013f4a0658228654079f6875bdb60ff6f1364ce930b9663ea",
+          "lines": 49
+        },
+        {
+          "path": "checks/cookies.py",
+          "sha256": "c2a15555b80a7c9d1143ea4977d41e2ac1f1b4d84f2c52fbb0a0309a66cb2de5",
+          "lines": 52
+        },
+        {
+          "path": "checks/cors.py",
+          "sha256": "0933c57814aa31cb1b49b27dea41ac89b77f29039be08a045192ad39ffc21816",
+          "lines": 37
+        },
+        {
+          "path": "checks/headers.py",
+          "sha256": "6dc42ac4677156f9fa98acee1dfb6087af6d9b910fc20e58f114ab86b124e6ef",
+          "lines": 48
+        },
+        {
+          "path": "core/__init__.py",
+          "sha256": "4fbcb643542bb95d69aa5b24c443afc25aa4eed0084c3918e81cb2281b58995c",
+          "lines": 1
+        },
+        {
+          "path": "core/client.py",
+          "sha256": "67bc78f74e5663128782374df9189a45a27d924af78b217f2ed90bc112f6bbea",
+          "lines": 61
+        },
+        {
+          "path": "core/crawler.py",
+          "sha256": "860f830c5d71879df37a22b336c52643bbdd66b2cd71a0477d7e77993a89942c",
+          "lines": 64
+        },
+        {
+          "path": "core/models.py",
+          "sha256": "f0d3baedf97ce059393edc569c5dd036243b492e09dfd9ff5e00ad3286846e0f",
+          "lines": 18
+        },
+        {
+          "path": "core/scope.py",
+          "sha256": "0406b0c0311e41f9bdf0f57b9e8589509d1d2e3088174fa532d623fdddcbe285",
+          "lines": 48
+        },
+        {
+          "path": "lab/demo_app.py",
+          "sha256": "d2c65b6c3d6d951a90fe24d80ac44f13171fcf9cebb0252122b0104296c6c375",
+          "lines": 119
+        },
+        {
+          "path": "main.py",
+          "sha256": "55e0a606da690b61f18470c6e26f47dd74ab5da0adec18751f81f8e378359500",
+          "lines": 147
+        },
+        {
+          "path": "reporting/__init__.py",
+          "sha256": "660bd8f8af89e53fdec68e3a5dded29d16879dc408887afef8f87041b217b7b5",
+          "lines": 1
+        },
+        {
+          "path": "reporting/generator.py",
+          "sha256": "5acb612dfbc34e6ad690bb7c15e4afc6651f7305b842b5e88fb78e58ab4e58a3",
+          "lines": 26
+        },
+        {
+          "path": "tests/test_checks.py",
+          "sha256": "c1321ca3745de4a2e10c6cde58a85c40f290cff71d482e7d45b7c3e84bb225a8",
+          "lines": 63
+        },
+        {
+          "path": "tests/test_client_and_evidence.py",
+          "sha256": "a95d485d61d97d4c4468878bc805f6342662922adc6353e6db0ae4aaf00fd297",
+          "lines": 71
+        },
+        {
+          "path": "tests/test_integration.py",
+          "sha256": "eb491266a0f49dcdbbcaee2c0ccc784aa1dd2590a6de3556711ec526333573bf",
+          "lines": 61
+        },
+        {
+          "path": "tests/test_regressions.py",
+          "sha256": "e9fe1de810d2fc345f4380902843bb713e87a0cbf7e5837557e46c4bd95d76f9",
+          "lines": 51
+        },
+        {
+          "path": "tests/test_scope.py",
+          "sha256": "4ec81894d7e9b9d13997678ddb752ddbc0dd8416f52d83a5f4a1a96b550dd905",
+          "lines": 33
+        }
+      ],
+      "functions": [
+        {
+          "file": "checks/authentication.py",
+          "name": "json_value",
+          "signature": "json_value(response, key)",
+          "line": 8,
+          "end_line": 15
+        },
+        {
+          "file": "checks/authentication.py",
+          "name": "check_authentication",
+          "signature": "check_authentication(target, profile, sessions, state)",
+          "line": 18,
+          "end_line": 42
+        },
+        {
+          "file": "checks/authorization.py",
+          "name": "read_json_dict",
+          "signature": "read_json_dict(response)",
+          "line": 8,
+          "end_line": 13
+        },
+        {
+          "file": "checks/authorization.py",
+          "name": "check_authorization",
+          "signature": "check_authorization(target, profile, sessions, state)",
+          "line": 16,
+          "end_line": 49
+        },
+        {
+          "file": "checks/cookies.py",
+          "name": "cookie_header_lines",
+          "signature": "cookie_header_lines(response)",
+          "line": 7,
+          "end_line": 13
+        },
+        {
+          "file": "checks/cookies.py",
+          "name": "check_cookies",
+          "signature": "check_cookies(response)",
+          "line": 16,
+          "end_line": 52
+        },
+        {
+          "file": "checks/cors.py",
+          "name": "check_cors",
+          "signature": "check_cors(target, profile, sessions, state)",
+          "line": 8,
+          "end_line": 37
+        },
+        {
+          "file": "checks/headers.py",
+          "name": "check_headers",
+          "signature": "check_headers(response)",
+          "line": 6,
+          "end_line": 48
+        },
+        {
+          "file": "core/client.py",
+          "name": "create_sessions",
+          "signature": "create_sessions(profile)",
+          "line": 11,
+          "end_line": 28
+        },
+        {
+          "file": "core/client.py",
+          "name": "fetch",
+          "signature": "fetch(target, path, profile, sessions, state, identity='anonymous', method='GET', headers=None)",
+          "line": 31,
+          "end_line": 56
+        },
+        {
+          "file": "core/client.py",
+          "name": "close_sessions",
+          "signature": "close_sessions(sessions)",
+          "line": 59,
+          "end_line": 61
+        },
+        {
+          "file": "core/crawler.py",
+          "name": "crawl",
+          "signature": "crawl(target, profile, sessions, state)",
+          "line": 11,
+          "end_line": 64
+        },
+        {
+          "file": "core/models.py",
+          "name": "finding",
+          "signature": "finding(category, title, severity, status, endpoint, observed, expected, fix, evidence='')",
+          "line": 6,
+          "end_line": 18
+        },
+        {
+          "file": "core/scope.py",
+          "name": "origin",
+          "signature": "origin(url)",
+          "line": 6,
+          "end_line": 16
+        },
+        {
+          "file": "core/scope.py",
+          "name": "safe_display_url",
+          "signature": "safe_display_url(url)",
+          "line": 19,
+          "end_line": 22
+        },
+        {
+          "file": "core/scope.py",
+          "name": "resolve",
+          "signature": "resolve(target, path, allowed_paths=None)",
+          "line": 25,
+          "end_line": 48
+        },
+        {
+          "file": "lab/demo_app.py",
+          "name": "DemoHandler.session_user",
+          "signature": "session_user(self)",
+          "line": 27,
+          "end_line": 34
+        },
+        {
+          "file": "lab/demo_app.py",
+          "name": "DemoHandler.reply",
+          "signature": "reply(self, status, content, content_type='application/json', cookie=False, cors=False)",
+          "line": 36,
+          "end_line": 55
+        },
+        {
+          "file": "lab/demo_app.py",
+          "name": "DemoHandler.json_reply",
+          "signature": "json_reply(self, status, data, cors=False)",
+          "line": 57,
+          "end_line": 58
+        },
+        {
+          "file": "lab/demo_app.py",
+          "name": "DemoHandler.do_GET",
+          "signature": "do_GET(self)",
+          "line": 60,
+          "end_line": 89
+        },
+        {
+          "file": "lab/demo_app.py",
+          "name": "DemoHandler.do_HEAD",
+          "signature": "do_HEAD(self)",
+          "line": 91,
+          "end_line": 92
+        },
+        {
+          "file": "lab/demo_app.py",
+          "name": "DemoHandler.do_OPTIONS",
+          "signature": "do_OPTIONS(self)",
+          "line": 94,
+          "end_line": 97
+        },
+        {
+          "file": "lab/demo_app.py",
+          "name": "main",
+          "signature": "main()",
+          "line": 100,
+          "end_line": 115
+        },
+        {
+          "file": "main.py",
+          "name": "load_profile",
+          "signature": "load_profile(filename)",
+          "line": 22,
+          "end_line": 30
+        },
+        {
+          "file": "main.py",
+          "name": "run_scan",
+          "signature": "run_scan(url, profile, report_format, output_folder)",
+          "line": 33,
+          "end_line": 123
+        },
+        {
+          "file": "main.py",
+          "name": "main",
+          "signature": "main()",
+          "line": 126,
+          "end_line": 143
+        },
+        {
+          "file": "reporting/generator.py",
+          "name": "save_reports",
+          "signature": "save_reports(report, format_name, folder)",
+          "line": 8,
+          "end_line": 26
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "DummyRaw.Headers.__init__",
+          "signature": "__init__(self, lines)",
+          "line": 9,
+          "end_line": 10
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "DummyRaw.Headers.getlist",
+          "signature": "getlist(self, name)",
+          "line": 11,
+          "end_line": 12
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "DummyRaw.__init__",
+          "signature": "__init__(self, lines)",
+          "line": 13,
+          "end_line": 14
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "make_response",
+          "signature": "make_response(headers=None, url='http://127.0.0.1:8765/')",
+          "line": 17,
+          "end_line": 23
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "test_missing_header_finding",
+          "signature": "test_missing_header_finding()",
+          "line": 26,
+          "end_line": 28
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "test_good_security_headers_no_findings",
+          "signature": "test_good_security_headers_no_findings()",
+          "line": 31,
+          "end_line": 38
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "test_hsts_relevant_only_for_https",
+          "signature": "test_hsts_relevant_only_for_https()",
+          "line": 41,
+          "end_line": 43
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "test_missing_session_cookie_flags",
+          "signature": "test_missing_session_cookie_flags()",
+          "line": 46,
+          "end_line": 51
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "test_good_cookie_flags",
+          "signature": "test_good_cookie_flags()",
+          "line": 54,
+          "end_line": 57
+        },
+        {
+          "file": "tests/test_checks.py",
+          "name": "test_invalid_json_is_not_access_evidence",
+          "signature": "test_invalid_json_is_not_access_evidence()",
+          "line": 60,
+          "end_line": 63
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "name": "response",
+          "signature": "response(data=None, status=200, headers=None)",
+          "line": 13,
+          "end_line": 19
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "name": "test_disallowed_method_and_request_cap_do_not_send",
+          "signature": "test_disallowed_method_and_request_cap_do_not_send()",
+          "line": 22,
+          "end_line": 27
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "name": "test_client_disables_redirects_and_sets_timeout",
+          "signature": "test_client_disables_redirects_and_sets_timeout()",
+          "line": 30,
+          "end_line": 39
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "name": "test_client_disables_redirects_and_sets_timeout.Session.request",
+          "signature": "request(self, method, url, **kwargs)",
+          "line": 32,
+          "end_line": 35
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "name": "test_cors_distinguishes_wildcard_from_credentialed_reflection",
+          "signature": "test_cors_distinguishes_wildcard_from_credentialed_reflection(monkeypatch, allowed, count)",
+          "line": 43,
+          "end_line": 49
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "name": "test_authorization_requires_working_positive_control",
+          "signature": "test_authorization_requires_working_positive_control(monkeypatch)",
+          "line": 52,
+          "end_line": 58
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "name": "test_html_report_escapes_untrusted_text",
+          "signature": "test_html_report_escapes_untrusted_text(tmp_path)",
+          "line": 61,
+          "end_line": 71
+        },
+        {
+          "file": "tests/test_integration.py",
+          "name": "free_port",
+          "signature": "free_port()",
+          "line": 17,
+          "end_line": 20
+        },
+        {
+          "file": "tests/test_integration.py",
+          "name": "wait_for_server",
+          "signature": "wait_for_server(port)",
+          "line": 23,
+          "end_line": 30
+        },
+        {
+          "file": "tests/test_integration.py",
+          "name": "test_live_lab_authorization",
+          "signature": "test_live_lab_authorization(secure, tmp_path)",
+          "line": 34,
+          "end_line": 61
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_authorization_requires_actual_boolean_true",
+          "signature": "test_authorization_requires_actual_boolean_true(acknowledgement, tmp_path)",
+          "line": 12,
+          "end_line": 16
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_ambiguous_encoded_paths_are_blocked",
+          "signature": "test_ambiguous_encoded_paths_are_blocked(path)",
+          "line": 23,
+          "end_line": 25
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_origin_does_not_confuse_zero_with_default_port",
+          "signature": "test_origin_does_not_confuse_zero_with_default_port()",
+          "line": 28,
+          "end_line": 29
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_crawler_resolves_links_and_forms_from_current_document",
+          "signature": "test_crawler_resolves_links_and_forms_from_current_document(monkeypatch)",
+          "line": 32,
+          "end_line": 51
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "name": "test_crawler_resolves_links_and_forms_from_current_document.fake_fetch",
+          "signature": "fake_fetch(target, path, profile, sessions, state)",
+          "line": 35,
+          "end_line": 45
+        },
+        {
+          "file": "tests/test_scope.py",
+          "name": "test_exact_origin",
+          "signature": "test_exact_origin()",
+          "line": 5,
+          "end_line": 6
+        },
+        {
+          "file": "tests/test_scope.py",
+          "name": "test_same_origin",
+          "signature": "test_same_origin()",
+          "line": 9,
+          "end_line": 10
+        },
+        {
+          "file": "tests/test_scope.py",
+          "name": "test_external_targets_blocked",
+          "signature": "test_external_targets_blocked(path)",
+          "line": 14,
+          "end_line": 16
+        },
+        {
+          "file": "tests/test_scope.py",
+          "name": "test_approved_path_prefix",
+          "signature": "test_approved_path_prefix()",
+          "line": 19,
+          "end_line": 22
+        },
+        {
+          "file": "tests/test_scope.py",
+          "name": "test_query_redacted",
+          "signature": "test_query_redacted()",
+          "line": 25,
+          "end_line": 28
+        },
+        {
+          "file": "tests/test_scope.py",
+          "name": "test_invalid_scheme",
+          "signature": "test_invalid_scheme()",
+          "line": 31,
+          "end_line": 33
+        }
+      ],
+      "import_bindings": [
+        {
+          "file": "checks/authentication.py",
+          "line": 3,
+          "origin": "requests",
+          "binding": "requests"
+        },
+        {
+          "file": "checks/authentication.py",
+          "line": 4,
+          "origin": "core.client.fetch",
+          "binding": "fetch"
+        },
+        {
+          "file": "checks/authentication.py",
+          "line": 5,
+          "origin": "core.models.finding",
+          "binding": "finding"
+        },
+        {
+          "file": "checks/authorization.py",
+          "line": 3,
+          "origin": "requests",
+          "binding": "requests"
+        },
+        {
+          "file": "checks/authorization.py",
+          "line": 4,
+          "origin": "core.client.fetch",
+          "binding": "fetch"
+        },
+        {
+          "file": "checks/authorization.py",
+          "line": 5,
+          "origin": "core.models.finding",
+          "binding": "finding"
+        },
+        {
+          "file": "checks/cookies.py",
+          "line": 3,
+          "origin": "http.cookies.SimpleCookie",
+          "binding": "SimpleCookie"
+        },
+        {
+          "file": "checks/cookies.py",
+          "line": 3,
+          "origin": "http.cookies.CookieError",
+          "binding": "CookieError"
+        },
+        {
+          "file": "checks/cookies.py",
+          "line": 4,
+          "origin": "core.models.finding",
+          "binding": "finding"
+        },
+        {
+          "file": "checks/cors.py",
+          "line": 3,
+          "origin": "requests",
+          "binding": "requests"
+        },
+        {
+          "file": "checks/cors.py",
+          "line": 4,
+          "origin": "core.client.fetch",
+          "binding": "fetch"
+        },
+        {
+          "file": "checks/cors.py",
+          "line": 5,
+          "origin": "core.models.finding",
+          "binding": "finding"
+        },
+        {
+          "file": "checks/headers.py",
+          "line": 3,
+          "origin": "core.models.finding",
+          "binding": "finding"
+        },
+        {
+          "file": "core/client.py",
+          "line": 3,
+          "origin": "os",
+          "binding": "os"
+        },
+        {
+          "file": "core/client.py",
+          "line": 4,
+          "origin": "time",
+          "binding": "time"
+        },
+        {
+          "file": "core/client.py",
+          "line": 5,
+          "origin": "requests",
+          "binding": "requests"
+        },
+        {
+          "file": "core/client.py",
+          "line": 6,
+          "origin": "core.scope.resolve",
+          "binding": "resolve"
+        },
+        {
+          "file": "core/crawler.py",
+          "line": 3,
+          "origin": "collections.deque",
+          "binding": "deque"
+        },
+        {
+          "file": "core/crawler.py",
+          "line": 4,
+          "origin": "urllib.parse.urlsplit",
+          "binding": "urlsplit"
+        },
+        {
+          "file": "core/crawler.py",
+          "line": 4,
+          "origin": "urllib.parse.parse_qs",
+          "binding": "parse_qs"
+        },
+        {
+          "file": "core/crawler.py",
+          "line": 5,
+          "origin": "requests",
+          "binding": "requests"
+        },
+        {
+          "file": "core/crawler.py",
+          "line": 6,
+          "origin": "bs4.BeautifulSoup",
+          "binding": "BeautifulSoup"
+        },
+        {
+          "file": "core/crawler.py",
+          "line": 7,
+          "origin": "core.client.fetch",
+          "binding": "fetch"
+        },
+        {
+          "file": "core/crawler.py",
+          "line": 8,
+          "origin": "core.scope.resolve",
+          "binding": "resolve"
+        },
+        {
+          "file": "core/crawler.py",
+          "line": 8,
+          "origin": "core.scope.safe_display_url",
+          "binding": "safe_display_url"
+        },
+        {
+          "file": "core/models.py",
+          "line": 3,
+          "origin": "core.scope.safe_display_url",
+          "binding": "safe_display_url"
+        },
+        {
+          "file": "core/scope.py",
+          "line": 3,
+          "origin": "urllib.parse.urljoin",
+          "binding": "urljoin"
+        },
+        {
+          "file": "core/scope.py",
+          "line": 3,
+          "origin": "urllib.parse.urlsplit",
+          "binding": "urlsplit"
+        },
+        {
+          "file": "core/scope.py",
+          "line": 3,
+          "origin": "urllib.parse.urlunsplit",
+          "binding": "urlunsplit"
+        },
+        {
+          "file": "core/scope.py",
+          "line": 3,
+          "origin": "urllib.parse.unquote",
+          "binding": "unquote"
+        },
+        {
+          "file": "lab/demo_app.py",
+          "line": 3,
+          "origin": "argparse",
+          "binding": "argparse"
+        },
+        {
+          "file": "lab/demo_app.py",
+          "line": 4,
+          "origin": "json",
+          "binding": "json"
+        },
+        {
+          "file": "lab/demo_app.py",
+          "line": 5,
+          "origin": "http.server.BaseHTTPRequestHandler",
+          "binding": "BaseHTTPRequestHandler"
+        },
+        {
+          "file": "lab/demo_app.py",
+          "line": 5,
+          "origin": "http.server.ThreadingHTTPServer",
+          "binding": "ThreadingHTTPServer"
+        },
+        {
+          "file": "lab/demo_app.py",
+          "line": 6,
+          "origin": "urllib.parse.urlsplit",
+          "binding": "urlsplit"
+        },
+        {
+          "file": "main.py",
+          "line": 3,
+          "origin": "argparse",
+          "binding": "argparse"
+        },
+        {
+          "file": "main.py",
+          "line": 4,
+          "origin": "json",
+          "binding": "json"
+        },
+        {
+          "file": "main.py",
+          "line": 5,
+          "origin": "datetime.datetime",
+          "binding": "datetime"
+        },
+        {
+          "file": "main.py",
+          "line": 5,
+          "origin": "datetime.timezone",
+          "binding": "timezone"
+        },
+        {
+          "file": "main.py",
+          "line": 7,
+          "origin": "requests",
+          "binding": "requests"
+        },
+        {
+          "file": "main.py",
+          "line": 8,
+          "origin": "yaml",
+          "binding": "yaml"
+        },
+        {
+          "file": "main.py",
+          "line": 10,
+          "origin": "core.client.create_sessions",
+          "binding": "create_sessions"
+        },
+        {
+          "file": "main.py",
+          "line": 10,
+          "origin": "core.client.close_sessions",
+          "binding": "close_sessions"
+        },
+        {
+          "file": "main.py",
+          "line": 10,
+          "origin": "core.client.fetch",
+          "binding": "fetch"
+        },
+        {
+          "file": "main.py",
+          "line": 11,
+          "origin": "core.scope.origin",
+          "binding": "origin"
+        },
+        {
+          "file": "main.py",
+          "line": 11,
+          "origin": "core.scope.safe_display_url",
+          "binding": "safe_display_url"
+        },
+        {
+          "file": "main.py",
+          "line": 12,
+          "origin": "urllib.parse.urlsplit",
+          "binding": "urlsplit"
+        },
+        {
+          "file": "main.py",
+          "line": 13,
+          "origin": "core.crawler.crawl",
+          "binding": "crawl"
+        },
+        {
+          "file": "main.py",
+          "line": 14,
+          "origin": "checks.headers.check_headers",
+          "binding": "check_headers"
+        },
+        {
+          "file": "main.py",
+          "line": 15,
+          "origin": "checks.cookies.check_cookies",
+          "binding": "check_cookies"
+        },
+        {
+          "file": "main.py",
+          "line": 16,
+          "origin": "checks.cors.check_cors",
+          "binding": "check_cors"
+        },
+        {
+          "file": "main.py",
+          "line": 17,
+          "origin": "checks.authentication.check_authentication",
+          "binding": "check_authentication"
+        },
+        {
+          "file": "main.py",
+          "line": 18,
+          "origin": "checks.authorization.check_authorization",
+          "binding": "check_authorization"
+        },
+        {
+          "file": "main.py",
+          "line": 19,
+          "origin": "reporting.generator.save_reports",
+          "binding": "save_reports"
+        },
+        {
+          "file": "reporting/generator.py",
+          "line": 3,
+          "origin": "json",
+          "binding": "json"
+        },
+        {
+          "file": "reporting/generator.py",
+          "line": 4,
+          "origin": "pathlib.Path",
+          "binding": "Path"
+        },
+        {
+          "file": "reporting/generator.py",
+          "line": 5,
+          "origin": "jinja2.Environment",
+          "binding": "Environment"
+        },
+        {
+          "file": "reporting/generator.py",
+          "line": 5,
+          "origin": "jinja2.FileSystemLoader",
+          "binding": "FileSystemLoader"
+        },
+        {
+          "file": "reporting/generator.py",
+          "line": 5,
+          "origin": "jinja2.select_autoescape",
+          "binding": "select_autoescape"
+        },
+        {
+          "file": "tests/test_checks.py",
+          "line": 1,
+          "origin": "requests.Response",
+          "binding": "Response"
+        },
+        {
+          "file": "tests/test_checks.py",
+          "line": 2,
+          "origin": "checks.headers.check_headers",
+          "binding": "check_headers"
+        },
+        {
+          "file": "tests/test_checks.py",
+          "line": 3,
+          "origin": "checks.cookies.check_cookies",
+          "binding": "check_cookies"
+        },
+        {
+          "file": "tests/test_checks.py",
+          "line": 4,
+          "origin": "checks.authorization.read_json_dict",
+          "binding": "read_json_dict"
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "line": 3,
+          "origin": "json",
+          "binding": "json"
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "line": 4,
+          "origin": "requests.Response",
+          "binding": "Response"
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "line": 5,
+          "origin": "pytest",
+          "binding": "pytest"
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "line": 7,
+          "origin": "core.client.fetch",
+          "binding": "fetch"
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "line": 8,
+          "origin": "checks.cors.check_cors",
+          "binding": "check_cors"
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "line": 9,
+          "origin": "checks.authorization.check_authorization",
+          "binding": "check_authorization"
+        },
+        {
+          "file": "tests/test_client_and_evidence.py",
+          "line": 10,
+          "origin": "reporting.generator.save_reports",
+          "binding": "save_reports"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 3,
+          "origin": "copy",
+          "binding": "copy"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 4,
+          "origin": "socket",
+          "binding": "socket"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 5,
+          "origin": "subprocess",
+          "binding": "subprocess"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 6,
+          "origin": "sys",
+          "binding": "sys"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 7,
+          "origin": "time",
+          "binding": "time"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 8,
+          "origin": "pathlib.Path",
+          "binding": "Path"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 10,
+          "origin": "pytest",
+          "binding": "pytest"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 11,
+          "origin": "main.load_profile",
+          "binding": "load_profile"
+        },
+        {
+          "file": "tests/test_integration.py",
+          "line": 11,
+          "origin": "main.run_scan",
+          "binding": "run_scan"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 3,
+          "origin": "pytest",
+          "binding": "pytest"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 4,
+          "origin": "requests.Response",
+          "binding": "Response"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 6,
+          "origin": "core.scope.origin",
+          "binding": "origin"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 6,
+          "origin": "core.scope.resolve",
+          "binding": "resolve"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 7,
+          "origin": "core.crawler.crawl",
+          "binding": "crawl"
+        },
+        {
+          "file": "tests/test_regressions.py",
+          "line": 8,
+          "origin": "main.run_scan",
+          "binding": "run_scan"
+        },
+        {
+          "file": "tests/test_scope.py",
+          "line": 1,
+          "origin": "pytest",
+          "binding": "pytest"
+        },
+        {
+          "file": "tests/test_scope.py",
+          "line": 2,
+          "origin": "core.scope.origin",
+          "binding": "origin"
+        },
+        {
+          "file": "tests/test_scope.py",
+          "line": 2,
+          "origin": "core.scope.resolve",
+          "binding": "resolve"
+        },
+        {
+          "file": "tests/test_scope.py",
+          "line": 2,
+          "origin": "core.scope.safe_display_url",
+          "binding": "safe_display_url"
+        }
+      ]
+    }
+  },
+  "main_manual_words": 35269,
+  "companion_words": 50252
+}

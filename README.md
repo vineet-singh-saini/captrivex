@@ -1,5 +1,7 @@
 # CAPTRIVEX
 
+**Detailed viva preparation:** [94-page manual with 400 answered questions and the exact-source companion](docs/viva/README.md). Includes Word, PDF, offline HTML and Markdown editions.
+
 **Offline network forensics and anomaly detection in Python.**
 
 CAPTRIVEX reads a PCAP, summarizes packet metadata and flags five time-window patterns with packet-number evidence. It uses Scapy and a command-line interface. No live capture, network transmission or database is required.
